@@ -1,4 +1,4 @@
-Beacon Server API
+# Beacon Server API
 
 ![](https://img.shields.io/badge/Python-3.6.0-blue.svg)
 ![](https://img.shields.io/badge/Flask-0.12.2-blue.svg)
