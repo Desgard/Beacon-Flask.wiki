@@ -8,14 +8,13 @@
 
 ## Root URL
 
-```
-https://beacon-flask.herokuapp.com
-```
+
+> https://beacon-flask.herokuapp.com
+
 
 ## 获取视频类别
 
-* `/beacon/v2/types`
-* `GET`
+> `[GET]`  `/beacon/v2/types`
 
 ### Response Sample
 
