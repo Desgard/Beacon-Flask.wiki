@@ -9,6 +9,54 @@
 ## Root URL
 
 ```
-https://beacon-flask.herokuapp.com/
+https://beacon-flask.herokuapp.com
 ```
+
+## 获取视频类别
+
+* `/beacon/v2/types`
+* `GET`
+
+### Response Sample
+
+```
+{
+"code": "200",
+"datas": [
+{
+"desc": "电影",
+"id": "1",
+"name": "电影"
+},
+{
+"desc": "电视剧",
+"id": "2",
+"name": "电视剧"
+},
+{
+"desc": "纪录片",
+"id": "3",
+"name": "纪录片"
+},
+{
+"desc": "动漫",
+"id": "4",
+"name": "动漫"
+},
+{
+"desc": "音乐",
+"id": "5",
+"name": "音乐"
+},
+{
+"desc": "综艺",
+"id": "6",
+"name": "综艺"
+},
+...
+```
+
+
+
+
 
