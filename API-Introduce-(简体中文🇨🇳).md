@@ -127,7 +127,7 @@
 ```json
 # 用户不存在
 {
-	"msg": "user_already_exists",
+	"msg": "user_not_exists",
 	"code": "206"
 }
 
@@ -144,4 +144,35 @@
 }
 ```
 
+### 查询用户收藏视频
 
+> `[GET]`  `/beacon/v2/add_uuid/get_like_video/<uuid>`
+
+#### Response Sample
+
+```json
+{
+	"code": 200,
+	"data": [
+		{
+			"a_id": "686568800",
+			"date_format": "2017-05-25",
+			"date_timestamp": "1495728000000",
+			"id": "686568800",
+			"img": "http://pic9.qiyipic.com/image/20170526/a6/f5/v_112400400_m_601.jpg",
+			"is_vip": "0",
+			"p_type": "3",
+			"play_count": "6454773",
+			"play_count_text": "645.5万",
+			"short_title": "第17期剩男剩女该差不多得了吗",
+			"sns_score": "",
+			"title": "奇葩说第4季之马思纯曝金马奖内幕与周冬雨互怼",
+			"total_num": "1",
+			"tv_id": "686568800",
+			"type": "normal",
+			"update_num": "1"
+		}
+	],
+	"msg": "get_all_like_videos"
+}
+```
