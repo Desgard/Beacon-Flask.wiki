@@ -72,7 +72,7 @@
 	"code": "206",
 	"msg": "user_already_exists"
 }
-
+```
 
 ### 添加视频播放记录
 
