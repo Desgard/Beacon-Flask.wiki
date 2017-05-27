@@ -107,8 +107,41 @@
 	"msg": "record_success",
 	"code": "200"
 }
-
 ```
 
+### 添加用户收藏视频
+
+> `[POST]`  `/beacon/v2/add_uuid/add_like_video`
+
+#### Request Sample
+
+```json
+{
+	"uuid": "123342121-3213-321321",
+	"video_id": "12345678"
+}
+```
+
+#### Response Sample
+
+```json
+# 用户不存在
+{
+	"msg": "user_already_exists",
+	"code": "206"
+}
+
+# 参数非法
+{
+	"msg": "data_invalid",
+	"code": "205"
+}
+
+# 新增记录成功
+{
+	"msg": "add_like_success",
+	"code": "200"
+}
+```
 
 
