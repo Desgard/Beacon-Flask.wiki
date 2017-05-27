@@ -2,7 +2,8 @@
 
 * Beacon API 简介
 * Root URL
-* 获取视频类别
+* 视频基础
+* 用户收藏
 
 ## Beacon API 简介
 
@@ -16,11 +17,13 @@
 > https://beacon-flask.herokuapp.com
 
 
-## 获取视频类别
+## 视频基础
+
+### 获取视频分类
 
 > `[GET]`  `/beacon/v2/types`
 
-### Response Sample
+#### Response Sample
 
 ```json
 {
@@ -49,7 +52,63 @@
     ......
 ```
 
+## 用户收藏
 
+### 添加用户
+
+> `[GET]`  `/beacon/v2/add_uuid/<uuid>`
+
+#### Response Sample
+
+```json
+# 成功
+{
+	"code": "200",
+	"msg": "new_user_write"
+}
+
+# 失败
+{
+	"code": "206",
+	"msg": "user_already_exists"
+}
+
+
+### 添加视频播放记录
+
+> `[POST]`  `/beacon/v2/add_uuid/add_play_history`
+
+#### Request Sample
+
+```json
+{
+	"uuid": "123342121-3213-321321",
+	"video_id": "12345678"
+}
+```
+
+#### Response Sample
+
+```json
+# 用户不存在
+{
+	"msg": "user_already_exists",
+	"code": "206"
+}
+
+# 新增记录成功
+{
+	"msg": "add_history_item",
+	"code": "200"
+}
+
+# 原视频记录更新成功
+{
+	"msg": "record_success",
+	"code": "200"
+}
+
+```
 
 
 
