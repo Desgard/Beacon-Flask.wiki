@@ -52,6 +52,56 @@
     ......
 ```
 
+### 获取5部当日视频
+
+> `[GET, POST]`  `/beacon/v2/top5`
+
+#### [GET] Response Sample
+
+```json
+// GET: 直接获取5个当日推荐视频
+{
+	"code": 200,
+	"datas": [
+	{
+		"a_id": "687527600",
+		"date_format": "2017-05-26",
+		"date_timestamp": "1495814400000",
+		"id": "687527600",
+		"img": "http://m.qiyipic.com/common/lego/20170527/e4a98fb5867a4bac8c64a910483617ae.jpg",
+		"is_vip": "0",
+		"p_type": "3",
+		"play_count": "1356622",
+		"play_count_text": "135.7万",
+		"short_title": "王大陆仇恨爆表遭众人围追堵截",
+		"sns_score": "",
+		"title": "高能少年团之王大陆惨遭围杀 张一山秀撩妹技能",
+		"total_num": "1",
+		"tv_id": "687527600",
+		"type": "normal",
+		"update_num": "1"
+	},
+	{
+		"a_id": "686937100",
+		"date_format": "2017-05-26",
+		"date_timestamp": "1495814400000",
+		"id": "686937100",
+		"img": "http://pic7.qiyipic.com/image/20170527/09/e3/v_112407494_m_601.jpg",
+		"is_vip": "0",
+		"p_type": "3",
+		"play_count": "31239",
+		"play_count_text": "3.1万",
+		"short_title": "大学教授纯工资不如保姆",
+		"sns_score": "",
+		"title": "大学教授纯工资不如保姆",
+		"total_num": "1",
+		"tv_id": "686937100",
+		"type": "normal",
+		"update_num": "1"
+	},
+......
+```
+
 ## 用户收藏
 
 ### 添加用户
