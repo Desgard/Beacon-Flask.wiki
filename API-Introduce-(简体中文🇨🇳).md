@@ -102,6 +102,63 @@
 ......
 ```
 
+
+#### [POST] Request Sample
+
+```json
+{
+	"types": ["电影", "电视剧", "综艺"]
+}
+```
+
+#### [POST] Response Sample
+
+```json
+{
+  "code": 200,
+  "msg": "today_top_5_filems",
+  "datas": [
+    {
+      "a_id": "679554600",
+      "date_format": "2017-05-26",
+      "date_timestamp": "1495814400000",
+      "id": "679554600",
+      "img": "http://pic5.qiyipic.com/image/20170526/fa/48/v_112331085_m_601_m1.jpg",
+      "is_vip": "1",
+      "p_type": "1",
+      "play_count": "47593",
+      "play_count_text": "4.8万",
+      "short_title": "轮回日",
+      "sns_score": "6.5",
+      "title": "轮回日",
+      "total_num": "1",
+      "tv_id": "679554600",
+      "type": "normal",
+      "update_num": "0"
+    },
+    {
+      "a_id": "206452001",
+      "date_format": "2017-05-10",
+      "date_timestamp": "1494432000000",
+      "id": "206452001",
+      "img": "http://pic4.qiyipic.com/image/20170511/f4/bb/a_100049389_m_601_m2.jpg",
+      "is_vip": "0",
+      "p_type": "2",
+      "play_count": "110416379",
+      "play_count_text": "1.1亿",
+      "short_title": "职场是个技术活",
+      "sns_score": "7.6",
+      "title": "职场是个技术活",
+      "total_num": "56",
+      "tv_id": "676916100",
+      "type": "normal",
+      "update_num": "29"
+    },
+    ......
+    ]
+}
+```
+
 ## 用户收藏
 
 ### 添加用户
