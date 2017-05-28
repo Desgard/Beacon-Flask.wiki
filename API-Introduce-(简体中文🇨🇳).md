@@ -216,6 +216,36 @@
 }
 ```
 
+### 添加视频历史记录
+
+> `[GET]` `/beacon/v2/add_uuid/get_like_video/<uuid>`
+
+#### Response Sample
+
+```json
+{
+  "code": 200,
+  "data": [
+    {
+      "user_id": "Desgard_Duan",
+      "video_id": 543435100,
+      "watch_date": "Sun, 28 May 2017 21:47:40 GMT"
+    },
+    {
+      "user_id": "Desgard_Duan",
+      "video_id": 204049301,
+      "watch_date": "Sun, 28 May 2017 21:47:31 GMT"
+    },
+    {
+      "user_id": "Desgard_Duan",
+      "video_id": 686568800,
+      "watch_date": "Sun, 28 May 2017 21:46:46 GMT"
+    }
+  ],
+  "msg": "get_all_histories"
+}
+```
+
 ### 添加用户收藏视频
 
 > `[POST]`  `/beacon/v2/add_uuid/add_like_video`
