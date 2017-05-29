@@ -183,7 +183,7 @@
 
 ### 添加视频播放记录
 
-> `[POST]`  `/beacon/v2/add_uuid/add_play_history`
+> `[POST]`  `/beacon/v2/add_play_history`
 
 #### Request Sample
 
@@ -248,7 +248,7 @@
 
 ### 添加用户收藏视频
 
-> `[POST]`  `/beacon/v2/add_uuid/add_like_video`
+> `[POST]`  `/beacon/v2/add_like_video`
 
 #### Request Sample
 
