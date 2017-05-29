@@ -216,9 +216,9 @@
 }
 ```
 
-### 添加视频历史记录
+### 查询播放记录
 
-> `[GET]` `/beacon/v2/get_like_video/<uuid>`
+> `[GET]` `/beacon/v2/get_play_history/<uuid>`
 
 #### Response Sample
 
