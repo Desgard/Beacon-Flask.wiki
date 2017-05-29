@@ -218,7 +218,7 @@
 
 ### 添加视频历史记录
 
-> `[GET]` `/beacon/v2/add_uuid/get_like_video/<uuid>`
+> `[GET]` `/beacon/v2/get_like_video/<uuid>`
 
 #### Response Sample
 
@@ -283,7 +283,7 @@
 
 ### 查询用户收藏视频
 
-> `[GET]`  `/beacon/v2/add_uuid/get_like_video/<uuid>`
+> `[GET]`  `/beacon/v2/get_like_video/<uuid>`
 
 #### Response Sample
 
